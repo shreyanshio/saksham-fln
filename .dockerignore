@@ -1,7 +1,7 @@
 node_modules
 .next
 .git
-.github
+.github 
 *.tsbuildinfo
 .DS_Store
 *.log
